@@ -33,7 +33,11 @@ export function TaskList() {
       <ul className="task-rows">
         {orderedTasks.map((task) => (
           <li
-            className={task.id === selectedTaskId ? 'task-row selected' : 'task-row'}
+            className={
+              task.id === selectedTaskId
+                ? `task-row selected priority-${task.priority}`
+                : `task-row priority-${task.priority}`
+            }
             key={task.id}
             onClick={() => selectTask(task.id)}
           >

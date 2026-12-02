@@ -4,7 +4,6 @@ import { ActivityLog } from './components/ActivityLog'
 import { AssigneeView } from './components/AssigneeView'
 import { CreateTaskForm } from './components/CreateTaskForm'
 import { SummaryPanel } from './components/SummaryPanel'
-import { TaskEditor } from './components/TaskEditor'
 import { TaskList } from './components/TaskList'
 import { useBoardStore } from './store'
 
@@ -49,9 +48,6 @@ export function App() {
         <div>
           <p className="eyebrow">Shared workspace</p>
           <h1>Task board</h1>
-          <p className="page-intro">
-            One board, five views, and a single shared state.
-          </p>
         </div>
         <span
           className={
@@ -67,7 +63,6 @@ export function App() {
       <div className="board-grid">
         <TaskList />
         <SummaryPanel />
-        <TaskEditor />
         <AssigneeView />
         <ActivityLog />
       </div>
